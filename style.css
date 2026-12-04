@@ -1,427 +1,219 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto 4Sale — Quality Vehicles</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">AUTO <span>4SALE</span></a>
+      <nav class="nav-links">
+        <a href="#inventory">Inventory</a>
+        <a href="#sell-car">Sell Your Car</a>
+        <a href="#finance">Finance Info</a>
+      </nav>
+      <a href="#sell-car" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </header>
 
-:root {
-  --bg: #0f172a;
-  --surface: #1e293b;
-  --surface-alt: #334155;
-  --text: #f8fafc;
-  --muted: #94a3b8;
-  --accent: #ef4444;
-  --accent-hover: #dc2626;
-  --border: #334155;
-}
+  <section class="hero">
+    <div class="container">
+      <h1>Find Your Next Ride with Confidence</h1>
+      <p>Inspected vehicles, transparent pricing, and easy trade-ins.</p>
+      <a href="#inventory" class="btn btn-primary">Browse Inventory</a>
+    </div>
+  </section>
 
-body {
-  font-family: system-ui, -apple-system, sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.5;
-}
+  <main id="inventory" class="container main-section">
+    <!-- Hidden radio buttons power pure-CSS filtering -->
+    <input type="radio" name="car-filter" id="filter-all" checked />
+    <input type="radio" name="car-filter" id="filter-bakkie" />
+    <input type="radio" name="car-filter" id="filter-suv" />
+    <input type="radio" name="car-filter" id="filter-sedan" />
+    <input type="radio" name="car-filter" id="filter-hatchback" />
 
-.container {
-  width: 100%;
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
+    <div class="section-header">
+      <h2>Featured Vehicles</h2>
+      <div class="type-pills">
+        <label for="filter-all">All</label>
+        <label for="filter-bakkie">Bakkies</label>
+        <label for="filter-suv">SUVs</label>
+        <label for="filter-sedan">Sedans</label>
+        <label for="filter-hatchback">Hatchbacks</label>
+      </div>
+    </div>
 
-/* Navbar */
-.navbar {
-  background: rgba(15, 23, 42, 0.95);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 30;
-}
+    <div class="car-grid">
+      <!-- Car 1 -->
+      <article class="car-card cat-bakkie">
+        <div class="car-thumb">
+          <span class="car-badge">Low Mileage</span>
+          <img src="hilux.jpg" alt="2024 Toyota Hilux 2.8 GD-6 Raider" />
+        </div>
+        <div class="car-body">
+          <h3>2024 Toyota Hilux 2.8 GD-6 Raider</h3>
+          <p class="car-price">R689,900</p>
+          <div class="car-specs">
+            <span>2024</span>
+            <span>18,500 km</span>
+            <span>Automatic</span>
+            <span>Diesel</span>
+          </div>
+          <a href="#details-1" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
 
-.nav-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 68px;
-}
+      <!-- Car 2 -->
+      <article class="car-card cat-hatchback">
+        <div class="car-thumb">
+          <span class="car-badge">Hot Hatch</span>
+          <img src="polo.jpg" alt="2023 Volkswagen Polo GTI 2.0 TSI" />
+        </div>
+        <div class="car-body">
+          <h3>2023 Volkswagen Polo GTI 2.0 TSI</h3>
+          <p class="car-price">R449,500</p>
+          <div class="car-specs">
+            <span>2023</span>
+            <span>26,000 km</span>
+            <span>DSG Auto</span>
+            <span>Petrol</span>
+          </div>
+          <a href="#details-2" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
 
-.logo {
-  font-size: 1.4rem;
-  font-weight: 800;
-  color: var(--text);
-  text-decoration: none;
-  letter-spacing: 0.5px;
-}
+      <!-- Car 3 -->
+      <article class="car-card cat-suv">
+        <div class="car-thumb">
+          <span class="car-badge">Fuel Saver</span>
+          <img src="corolla.jpg" alt="2025 Toyota Corolla Cross 1.8 Hybrid" />
+        </div>
+        <div class="car-body">
+          <h3>2025 Toyota Corolla Cross 1.8 Hybrid</h3>
+          <p class="car-price">R479,000</p>
+          <div class="car-specs">
+            <span>2025</span>
+            <span>9,200 km</span>
+            <span>CVT</span>
+            <span>Hybrid</span>
+          </div>
+          <a href="#details-3" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
 
-.logo span {
-  color: var(--accent);
-}
+      <!-- Car 4 -->
+      <article class="car-card cat-sedan">
+        <div class="car-thumb">
+          <span class="car-badge">Executive</span>
+          <img src="bmw.jpg" alt="2022 BMW 320d M Sport" />
+        </div>
+        <div class="car-body">
+          <h3>2022 BMW 320d M Sport</h3>
+          <p class="car-price">R595,000</p>
+          <div class="car-specs">
+            <span>2022</span>
+            <span>41,000 km</span>
+            <span>Automatic</span>
+            <span>Diesel</span>
+          </div>
+          <a href="#details-4" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
+    </div>
+  </main>
 
-.nav-links {
-  display: flex;
-  gap: 24px;
-}
+  <section id="sell-car" class="sell-banner">
+    <div class="container">
+      <h2>Trade In or Book a Test Drive</h2>
+      <p>Leave your details and our team will get back to you.</p>
+      <form class="enquiry-form" action="#submitted" method="get">
+        <input type="text" placeholder="Full Name" required />
+        <input type="tel" placeholder="Phone Number" required />
+        <input type="text" placeholder="Vehicle of Interest / Trade-In" required />
+        <button type="submit" class="btn btn-primary">Submit Request</button>
+      </form>
+    </div>
+  </section>
 
-.nav-links a {
-  color: var(--muted);
-  text-decoration: none;
-  font-weight: 500;
-}
+  <section id="finance" class="container finance-section">
+    <h2>Finance & Warranty Highlights</h2>
+    <div class="info-cards">
+      <div class="info-card">
+        <h3>Flexible Terms</h3>
+        <p>Finance options over 48, 60, or 72 months with all major banks.</p>
+      </div>
+      <div class="info-card">
+        <h3>80-Point Inspection</h3>
+        <p>Every vehicle passes roadworthy, mechanical, and history checks.</p>
+      </div>
+      <div class="info-card">
+        <h3>Trade-In Welcome</h3>
+        <p>Use your current vehicle as a deposit toward your next car.</p>
+      </div>
+    </div>
+  </section>
 
-.nav-links a:hover {
-  color: var(--text);
-}
+  <!-- Pure-CSS Modals -->
+  <div id="details-1" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="hilux.jpg" alt="Toyota Hilux" class="modal-img" />
+      <h3>2024 Toyota Hilux 2.8 GD-6 Raider</h3>
+      <p class="car-price">R689,900</p>
+      <p class="modal-text">Full service history, tow bar, tonneau cover, leather seats, and balance of factory warranty.</p>
+      <a href="#sell-car" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
 
-/* Buttons */
-.btn {
-  border: none;
-  border-radius: 8px;
-  padding: 10px 16px;
-  font-weight: 600;
-  cursor: pointer;
-  font-size: 0.9rem;
-  transition: background 0.15s ease;
-}
+  <div id="details-2" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="polo.jpg" alt="VW Polo GTI" class="modal-img" />
+      <h3>2023 Volkswagen Polo GTI 2.0 TSI</h3>
+      <p class="car-price">R449,500</p>
+      <p class="modal-text">Panoramic sunroof, digital cockpit, LED matrix headlights, and 18-inch alloy wheels.</p>
+      <a href="#sell-car" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
 
-.btn-primary {
-  background: var(--accent);
-  color: #fff;
-}
+  <div id="details-3" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="corolla.jpg" alt="Toyota Corolla Cross" class="modal-img" />
+      <h3>2025 Toyota Corolla Cross 1.8 Hybrid</h3>
+      <p class="car-price">R479,000</p>
+      <p class="modal-text">Low fuel consumption, adaptive cruise control, reverse camera, and smartphone integration.</p>
+      <a href="#sell-car" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
 
-.btn-primary:hover {
-  background: var(--accent-hover);
-}
+  <div id="details-4" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="bmw.jpg" alt="BMW 320d M Sport" class="modal-img" />
+      <h3>2022 BMW 320d M Sport</h3>
+      <p class="car-price">R595,000</p>
+      <p class="modal-text">M Sport styling package, sports seats, premium audio, and full service record.</p>
+      <a href="#sell-car" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
 
-.btn-secondary {
-  background: var(--surface-alt);
-  color: var(--text);
-}
+  <div id="submitted" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <h3>Request Received!</h3>
+      <p class="modal-text">Thank you. One of our Auto 4Sale sales consultants will call you shortly.</p>
+      <a href="#inventory" class="btn btn-primary">Back to Inventory</a>
+    </div>
+  </div>
 
-.btn-secondary:hover {
-  background: #475569;
-}
-
-.btn-outline {
-  background: transparent;
-  color: var(--text);
-  border: 1px solid var(--border);
-}
-
-.btn-outline:hover {
-  border-color: var(--accent);
-}
-
-/* Hero & Filters */
-.hero {
-  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-  padding: 56px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-content h1 {
-  font-size: 2.25rem;
-  margin-bottom: 8px;
-}
-
-.hero-content p {
-  color: var(--muted);
-  margin-bottom: 24px;
-}
-
-.search-bar {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr auto;
-  gap: 12px;
-  background: var(--surface);
-  padding: 14px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-}
-
-input,
-select {
-  background: var(--bg);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 10px 12px;
-  font-size: 0.95rem;
-}
-
-/* Inventory Grid */
-.main-section {
-  padding: 48px 20px;
-}
-
-.section-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 24px;
-}
-
-.car-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 24px;
-}
-
-.car-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.car-thumb {
-  width: 100%;
-  height: 190px;
-  background: #0b1120;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-}
-
-.car-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background: var(--accent);
-  color: #fff;
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: 999px;
-}
-
-.car-body {
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  flex: 1;
-}
-
-.car-title {
-  font-size: 1.15rem;
-  font-weight: 700;
-}
-
-.car-price {
-  font-size: 1.3rem;
-  font-weight: 800;
-  color: #38bdf8;
-}
-
-.car-specs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  font-size: 0.82rem;
-  color: var(--muted);
-}
-
-.car-specs span {
-  background: var(--bg);
-  padding: 4px 8px;
-  border-radius: 6px;
-}
-
-.car-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 8px;
-}
-
-.car-actions .btn-primary {
-  flex: 1;
-}
-
-/* Sell Banner & Finance */
-.sell-banner {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 44px 0;
-}
-
-.sell-inner h2 {
-  margin-bottom: 6px;
-}
-
-.sell-inner p {
-  color: var(--muted);
-  margin-bottom: 18px;
-}
-
-.valuation-form {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr auto;
-  gap: 12px;
-}
-
-.finance-section {
-  padding: 48px 20px;
-}
-
-.finance-section h2 {
-  margin-bottom: 18px;
-}
-
-.finance-box {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 16px;
-  background: var(--surface);
-  padding: 22px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  align-items: end;
-}
-
-.finance-box label {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-size: 0.88rem;
-  color: var(--muted);
-}
-
-.finance-result {
-  background: var(--bg);
-  padding: 12px 16px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-}
-
-.finance-result span {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-
-.finance-result strong {
-  font-size: 1.35rem;
-  color: #4ade80;
-}
-
-.status-msg {
-  margin-top: 10px;
-  color: #4ade80;
-  font-weight: 600;
-  font-size: 0.92rem;
-}
-
-/* Modal */
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(2, 6, 23, 0.82);
-  z-index: 50;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal.open {
-  display: flex;
-}
-
-.modal-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  max-width: 560px;
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-}
-
-.modal-close {
-  position: absolute;
-  top: 12px;
-  right: 14px;
-  background: rgba(15, 23, 42, 0.8);
-  color: #fff;
-  border: none;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  font-size: 1.4rem;
-  cursor: pointer;
-}
-
-.modal-image {
-  height: 220px;
-  background: #0b1120;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal-body {
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.modal-price {
-  font-size: 1.4rem;
-  font-weight: 800;
-  color: #38bdf8;
-}
-
-.modal-specs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  font-size: 0.85rem;
-}
-
-.modal-specs span {
-  background: var(--bg);
-  padding: 5px 10px;
-  border-radius: 6px;
-}
-
-.modal-desc {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
-.enquiry-form {
-  display: grid;
-  grid-template-columns: 1fr 1fr auto;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.enquiry-form h4 {
-  grid-column: 1 / -1;
-  font-size: 0.95rem;
-}
-
-.footer {
-  border-top: 1px solid var(--border);
-  padding: 24px 0;
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.88rem;
-}
-
-@media (max-width: 820px) {
-  .search-bar,
-  .valuation-form,
-  .enquiry-form {
-    grid-template-columns: 1fr;
-  }
-  .nav-links {
-    display: none;
-  }
-}
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Auto 4Sale Dealership. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
