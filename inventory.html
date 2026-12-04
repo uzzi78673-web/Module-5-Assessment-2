@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto 4Sale — Inventory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">AUTO <span>4SALE</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="inventory.html" class="active">Inventory</a>
+        <a href="finance.html">Finance</a>
+        <a href="sell.html">Sell Your Car</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <a href="finance.html" class="btn btn-primary">Apply Finance</a>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Vehicle Inventory</h1>
+      <p>Filter by body type or click any vehicle to view details and book a test drive.</p>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <input type="radio" name="car-filter" id="filter-all" checked />
+    <input type="radio" name="car-filter" id="filter-bakkie" />
+    <input type="radio" name="car-filter" id="filter-suv" />
+    <input type="radio" name="car-filter" id="filter-sedan" />
+    <input type="radio" name="car-filter" id="filter-hatchback" />
+
+    <div class="section-header">
+      <h2>Available Vehicles</h2>
+      <div class="type-pills">
+        <label for="filter-all">All</label>
+        <label for="filter-bakkie">Bakkies</label>
+        <label for="filter-suv">SUVs</label>
+        <label for="filter-sedan">Sedans</label>
+        <label for="filter-hatchback">Hatchbacks</label>
+      </div>
+    </div>
+
+    <div class="car-grid">
+      <article class="car-card cat-bakkie">
+        <div class="car-thumb">
+          <span class="car-badge">Low Mileage</span>
+          <img src="hilux.jpg" alt="2024 Toyota Hilux 2.8 GD-6 Raider" />
+        </div>
+        <div class="car-body">
+          <h3>2024 Toyota Hilux 2.8 GD-6 Raider</h3>
+          <p class="car-price">R689,900</p>
+          <div class="car-specs">
+            <span>2024</span>
+            <span>18,500 km</span>
+            <span>Automatic</span>
+            <span>Diesel</span>
+          </div>
+          <a href="#details-1" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card cat-hatchback">
+        <div class="car-thumb">
+          <span class="car-badge">Hot Hatch</span>
+          <img src="polo.jpg" alt="2023 Volkswagen Polo GTI 2.0 TSI" />
+        </div>
+        <div class="car-body">
+          <h3>2023 Volkswagen Polo GTI 2.0 TSI</h3>
+          <p class="car-price">R449,500</p>
+          <div class="car-specs">
+            <span>2023</span>
+            <span>26,000 km</span>
+            <span>DSG Auto</span>
+            <span>Petrol</span>
+          </div>
+          <a href="#details-2" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card cat-suv">
+        <div class="car-thumb">
+          <span class="car-badge">Fuel Saver</span>
+          <img src="corolla.jpg" alt="2025 Toyota Corolla Cross 1.8 Hybrid" />
+        </div>
+        <div class="car-body">
+          <h3>2025 Toyota Corolla Cross 1.8 Hybrid</h3>
+          <p class="car-price">R479,000</p>
+          <div class="car-specs">
+            <span>2025</span>
+            <span>9,200 km</span>
+            <span>CVT</span>
+            <span>Hybrid</span>
+          </div>
+          <a href="#details-3" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card cat-sedan">
+        <div class="car-thumb">
+          <span class="car-badge">Executive</span>
+          <img src="bmw.jpg" alt="2022 BMW 320d M Sport" />
+        </div>
+        <div class="car-body">
+          <h3>2022 BMW 320d M Sport</h3>
+          <p class="car-price">R595,000</p>
+          <div class="car-specs">
+            <span>2022</span>
+            <span>41,000 km</span>
+            <span>Automatic</span>
+            <span>Diesel</span>
+          </div>
+          <a href="#details-4" class="btn btn-primary full-btn">View Details</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <div id="details-1" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="hilux.jpg" alt="Toyota Hilux" class="modal-img" />
+      <h3>2024 Toyota Hilux 2.8 GD-6 Raider</h3>
+      <p class="car-price">R689,900</p>
+      <p class="modal-text">Full service history, tow bar, tonneau cover, leather seats, and balance of factory warranty.</p>
+      <a href="sell.html" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
+
+  <div id="details-2" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="polo.jpg" alt="VW Polo GTI" class="modal-img" />
+      <h3>2023 Volkswagen Polo GTI 2.0 TSI</h3>
+      <p class="car-price">R449,500</p>
+      <p class="modal-text">Panoramic sunroof, digital cockpit, LED matrix headlights, and 18-inch alloy wheels.</p>
+      <a href="sell.html" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
+
+  <div id="details-3" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="corolla.jpg" alt="Toyota Corolla Cross" class="modal-img" />
+      <h3>2025 Toyota Corolla Cross 1.8 Hybrid</h3>
+      <p class="car-price">R479,000</p>
+      <p class="modal-text">Low fuel consumption, adaptive cruise control, reverse camera, and smartphone integration.</p>
+      <a href="sell.html" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
+
+  <div id="details-4" class="modal">
+    <div class="modal-card">
+      <a href="#inventory" class="modal-close">&times;</a>
+      <img src="bmw.jpg" alt="BMW 320d M Sport" class="modal-img" />
+      <h3>2022 BMW 320d M Sport</h3>
+      <p class="car-price">R595,000</p>
+      <p class="modal-text">M Sport styling package, sports seats, premium audio, and full service record.</p>
+      <a href="sell.html" class="btn btn-primary">Book Test Drive</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Auto 4Sale Dealership. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
