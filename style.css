@@ -1,5 +1,4 @@
-
- * {
+* {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -41,10 +40,11 @@ body {
   justify-content: space-between;
   gap: 20px;
   min-height: 72px;
+  flex-wrap: wrap;
 }
 
 .logo {
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 800;
   color: #ffffff;
   text-decoration: none;
@@ -58,7 +58,7 @@ body {
 .nav-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 22px;
 }
 
 .nav-links a {
@@ -114,10 +114,10 @@ body {
   margin-top: auto;
 }
 
-/* Hero & Banners */
+/* Hero & Page Banners */
 .hero {
   background: radial-gradient(circle at top right, #1e293b 0%, #0b1120 70%);
-  padding: 72px 0;
+  padding: 68px 0;
   border-bottom: 1px solid #1e293b;
 }
 
@@ -128,10 +128,10 @@ body {
 }
 
 .hero h1 {
-  font-size: 2.5rem;
+  font-size: 2.4rem;
   font-weight: 800;
   margin-bottom: 12px;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.4px;
 }
 
 .page-banner h1 {
@@ -143,9 +143,9 @@ body {
 .hero p,
 .page-banner p {
   color: #94a3b8;
-  font-size: 1.05rem;
-  margin-bottom: 24px;
-  max-width: 620px;
+  font-size: 1.02rem;
+  margin-bottom: 22px;
+  max-width: 640px;
 }
 
 /* Main Section */
@@ -160,7 +160,7 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  margin-bottom: 28px;
+  margin-bottom: 26px;
 }
 
 .section-header h2 {
@@ -226,251 +226,3 @@ input[name="car-filter"] {
   border-radius: 14px;
   overflow: hidden;
   display: flex;
-  flex-direction: column;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
-}
-
-.car-thumb {
-  height: 200px;
-  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #64748b;
-  font-size: 0.85rem;
-  text-align: center;
-  padding: 12px;
-}
-
-.car-thumb img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.car-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background-color: #ef4444;
-  color: #ffffff;
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: 999px;
-  z-index: 2;
-}
-
-.car-body {
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  flex: 1;
-}
-
-.car-body h3 {
-  font-size: 1.12rem;
-  font-weight: 700;
-  color: #f8fafc;
-}
-
-.car-price {
-  font-size: 1.35rem;
-  font-weight: 800;
-  color: #38bdf8;
-}
-
-.car-specs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  font-size: 0.82rem;
-  color: #cbd5e1;
-}
-
-.car-specs span {
-  background-color: #1e293b;
-  padding: 5px 10px;
-  border-radius: 6px;
-}
-
-/* Forms & Info Cards */
-.contact-layout {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 24px;
-  align-items: start;
-}
-
-.form-card {
-  background-color: #111827;
-  border: 1px solid #1e293b;
-  border-radius: 14px;
-  padding: 28px;
-  max-width: 720px;
-  display: grid;
-  gap: 16px;
-}
-
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.field label {
-  font-size: 0.9rem;
-  color: #cbd5e1;
-  font-weight: 600;
-}
-
-.field input,
-.field select,
-.field textarea {
-  background-color: #0b1120;
-  color: #f8fafc;
-  border: 1px solid #334155;
-  border-radius: 8px;
-  padding: 11px 14px;
-  font-size: 0.95rem;
-  font-family: inherit;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-  outline: none;
-  border-color: #ef4444;
-}
-
-.info-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 18px;
-  margin-bottom: 28px;
-}
-
-.info-card {
-  background-color: #111827;
-  border: 1px solid #1e293b;
-  border-radius: 12px;
-  padding: 22px;
-}
-
-.info-card h3 {
-  margin-bottom: 8px;
-  color: #f8fafc;
-}
-
-.info-card p {
-  color: #94a3b8;
-  font-size: 0.92rem;
-}
-
-/* Pure CSS Modal via :target */
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background-color: rgba(2, 6, 23, 0.88);
-  z-index: 50;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal:target {
-  display: flex;
-}
-
-.modal-card {
-  background-color: #111827;
-  border: 1px solid #334155;
-  border-radius: 14px;
-  max-width: 500px;
-  width: 100%;
-  padding: 24px;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.modal-img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-  border-radius: 8px;
-  background-color: #1e293b;
-}
-
-.modal-close {
-  position: absolute;
-  top: 14px;
-  right: 16px;
-  background-color: #0f172a;
-  border: 1px solid #334155;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  text-align: center;
-  text-decoration: none;
-  color: #f8fafc;
-  font-size: 1.4rem;
-  line-height: 30px;
-}
-
-.modal-text {
-  color: #cbd5e1;
-}
-
-/* Thank You Box */
-.thank-box {
-  background-color: #111827;
-  border: 1px solid #1e293b;
-  border-radius: 14px;
-  padding: 36px;
-  max-width: 560px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.thank-box p {
-  color: #cbd5e1;
-}
-
-.thank-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-/* Footer */
-.footer {
-  background-color: #0f172a;
-  border-top: 1px solid #1e293b;
-  padding: 24px 0;
-  text-align: center;
-  color: #94a3b8;
-  font-size: 0.9rem;
-}
-
-@media (max-width: 780px) {
-  .contact-layout {
-    grid-template-columns: 1fr;
-  }
-  .hero h1 {
-    font-size: 1.85rem;
-  }
-  .nav-links {
-    gap: 14px;
-    font-size: 0.88rem;
-  }
-}
