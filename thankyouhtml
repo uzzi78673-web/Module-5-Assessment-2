@@ -29,7 +29,7 @@
   </section>
 
   <main class="container main-section">
-    <form class="form-card" action="thank-you.html" method="get">
+    <form class="form-card" action="thankyou.html" method="get">
       <h2>Sell or Trade-In Details</h2>
 
       <div class="field">
