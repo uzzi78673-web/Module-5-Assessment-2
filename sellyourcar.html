@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Auto 4Sale — Sell or Trade In Your Car</title>
+  <title>Auto 4Sale — Sell Your Car</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -23,14 +23,14 @@
 
   <section class="page-banner">
     <div class="container">
-      <h1>Sell or Trade In Your Car</h1>
-      <p>Request a vehicle valuation or book a test drive with our sales team.</p>
+      <h1>Sell Your Car</h1>
+      <p>Get a quick valuation or book a trade-in assessment with our dealership team.</p>
     </div>
   </section>
 
   <main class="container main-section">
     <form class="form-card" action="thank-you.html" method="get">
-      <h2>Car Valuation &amp; Test Drive Form</h2>
+      <h2>Sell or Trade-In Details</h2>
 
       <div class="field">
         <label for="sell-name">Full Name</label>
@@ -43,21 +43,31 @@
       </div>
 
       <div class="field">
-        <label for="sell-car">Your Car Make, Model &amp; Year</label>
-        <input id="sell-car" type="text" name="car" placeholder="e.g. 2021 VW Polo 1.0 TSI" required />
+        <label for="sell-vehicle">Vehicle Make, Model &amp; Year</label>
+        <input id="sell-vehicle" type="text" name="vehicle" placeholder="e.g. 2022 Toyota Hilux 2.4 GD-6" required />
       </div>
 
       <div class="field">
-        <label for="sell-km">Mileage (km)</label>
-        <input id="sell-km" type="number" name="km" placeholder="e.g. 54000" min="0" required />
+        <label for="sell-mileage">Mileage (km)</label>
+        <input id="sell-mileage" type="number" name="mileage" placeholder="e.g. 42000" min="0" required />
       </div>
 
       <div class="field">
-        <label for="sell-notes">Notes or Preferred Test Drive Vehicle</label>
-        <textarea id="sell-notes" name="notes" rows="4" placeholder="Condition, service history, or test drive booking..."></textarea>
+        <label for="sell-condition">Overall Condition</label>
+        <select id="sell-condition" name="condition" required>
+          <option value="">Select condition</option>
+          <option value="excellent">Excellent — Full service history, no repairs needed</option>
+          <option value="good">Good — Minor wear and tear</option>
+          <option value="fair">Fair — Needs maintenance or bodywork</option>
+        </select>
       </div>
 
-      <button type="submit" class="btn btn-primary">Submit Request</button>
+      <div class="field">
+        <label for="sell-notes">Additional Notes</label>
+        <textarea id="sell-notes" name="notes" rows="4" placeholder="Service history, extras, or trade-in vehicle of interest..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Submit Car Details</button>
     </form>
   </main>
 
