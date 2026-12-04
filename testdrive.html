@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto 4Sale — Book a Test Drive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">AUTO <span>4SALE</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="finance.html">Finance</a>
+        <a href="sell.html">Sell Your Car</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <a href="inventory.html" class="btn btn-primary">Browse Cars</a>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Book a Test Drive</h1>
+      <p>Choose your vehicle, pick a preferred date and time, and get behind the wheel at our showroom.</p>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <div class="contact-layout">
+      <form class="form-card" action="thank-you.html" method="get">
+        <h2>Test Drive Appointment</h2>
+
+        <div class="field">
+          <label for="td-vehicle">Select Vehicle</label>
+          <select id="td-vehicle" name="vehicle" required>
+            <option value="">Choose a vehicle from inventory</option>
+            <option value="hilux">2024 Toyota Hilux 2.8 GD-6 Raider — R689,900</option>
+            <option value="polo">2023 Volkswagen Polo GTI 2.0 TSI — R449,500</option>
+            <option value="corolla">2025 Toyota Corolla Cross 1.8 Hybrid — R479,000</option>
+            <option value="bmw">2022 BMW 320d M Sport — R595,000</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="td-name">Full Name</label>
+          <input id="td-name" type="text" name="name" placeholder="Enter your full name" required />
+        </div>
+
+        <div class="field">
+          <label for="td-phone">Phone Number</label>
+          <input id="td-phone" type="tel" name="phone" placeholder="Enter your phone number" required />
+        </div>
+
+        <div class="field">
+          <label for="td-email">Email Address</label>
+          <input id="td-email" type="email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="field">
+          <label for="td-date">Preferred Date</label>
+          <input id="td-date" type="date" name="date" required />
+        </div>
+
+        <div class="field">
+          <label for="td-time">Preferred Time Slot</label>
+          <select id="td-time" name="time" required>
+            <option value="">Select a time slot</option>
+            <option value="09:00">09:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="14:00">02:00 PM</option>
+            <option value="16:00">04:00 PM</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Confirm Test Drive</button>
+      </form>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <h3>What to Bring</h3>
+          <p>Please bring a valid South African driver's licence or international driving permit to your appointment.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Showroom Address</h3>
+          <p>42 Main Drive, Auto Park<br />Makhanda, Eastern Cape</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Auto 4Sale Dealership. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
