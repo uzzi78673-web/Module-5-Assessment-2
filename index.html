@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto 4Sale — Quality Pre-Owned & New Vehicles</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">AUTO <span>4SALE</span></a>
+      <nav class="nav-links">
+        <a href="#inventory">Inventory</a>
+        <a href="#sell-car">Sell Your Car</a>
+        <a href="#finance">Finance</a>
+      </nav>
+      <button id="saved-btn" class="btn btn-outline" type="button">
+        Saved (<span id="saved-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Find Your Next Ride with Confidence</h1>
+      <p>Inspected vehicles, transparent pricing, and instant online test-drive booking.</p>
+
+      <form id="filter-form" class="search-bar">
+        <input type="text" id="search-input" placeholder="Search make, model, or keyword..." />
+        <select id="type-filter">
+          <option value="all">All Body Types</option>
+          <option value="Sedan">Sedan</option>
+          <option value="SUV">SUV</option>
+          <option value="Bakkie">Bakkie / Pickup</option>
+          <option value="Coupe">Sports Coupe</option>
+          <option value="Hatchback">Hatchback</option>
+        </select>
+        <select id="price-filter">
+          <option value="all">Any Price</option>
+          <option value="300000">Under R300,000</option>
+          <option value="500000">Under R500,000</option>
+          <option value="800000">Under R800,000</option>
+        </select>
+        <button type="button" id="reset-filters" class="btn btn-secondary">Reset</button>
+      </form>
+    </div>
+  </section>
+
+  <main id="inventory" class="container main-section">
+    <div class="section-header">
+      <h2>Featured Vehicles (<span id="result-count">6</span>)</h2>
+      <select id="sort-select" aria-label="Sort vehicles">
+        <option value="featured">Sort: Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="year-desc">Year: Newest First</option>
+      </select>
+    </div>
+
+    <div id="car-grid" class="car-grid"></div>
+  </main>
+
+  <section id="sell-car" class="sell-banner">
+    <div class="container sell-inner">
+      <div>
+        <h2>Want to Trade In or Sell Your Car?</h2>
+        <p>Get a same-day cash valuation or apply your trade-in toward any vehicle on our floor.</p>
+      </div>
+      <form id="valuation-form" class="valuation-form">
+        <input type="text" id="val-car" placeholder="Make & Model (e.g. 2021 VW Polo)" required />
+        <input type="number" id="val-km" placeholder="Mileage (km)" required />
+        <input type="tel" id="val-phone" placeholder="Your Phone Number" required />
+        <button type="submit" class="btn btn-primary">Get Instant Estimate</button>
+      </form>
+      <p id="valuation-msg" class="status-msg"></p>
+    </div>
+  </section>
+
+  <section id="finance" class="container finance-section">
+    <h2>Quick Monthly Installment Estimator</h2>
+    <div class="finance-box">
+      <label>
+        Vehicle Price (R)
+        <input type="number" id="fin-price" value="350000" step="10000" />
+      </label>
+      <label>
+        Deposit (R)
+        <input type="number" id="fin-deposit" value="35000" step="5000" />
+      </label>
+      <label>
+        Term (Months)
+        <select id="fin-months">
+          <option value="48">48 Months</option>
+          <option value="60" selected>60 Months</option>
+          <option value="72">72 Months</option>
+        </select>
+      </label>
+      <div class="finance-result">
+        <span>Estimated Monthly Payment</span>
+        <strong id="fin-output">R6,850 / mo</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vehicle Details & Enquiry Modal -->
+  <div id="car-modal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button id="close-modal" class="modal-close" type="button">&times;</button>
+      <div id="modal-image" class="modal-image"></div>
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <p id="modal-price" class="modal-price"></p>
+        <div id="modal-specs" class="modal-specs"></div>
+        <p id="modal-desc" class="modal-desc"></p>
+
+        <form id="enquiry-form" class="enquiry-form">
+          <h4>Book a Test Drive / Enquire</h4>
+          <input type="text" id="enq-name" placeholder="Full Name" required />
+          <input type="tel" id="enq-phone" placeholder="Phone Number" required />
+          <button type="submit" class="btn btn-primary">Send Enquiry</button>
+        </form>
+        <p id="enquiry-msg" class="status-msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Auto 4Sale Dealership. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
