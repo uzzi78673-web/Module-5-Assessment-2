@@ -24,14 +24,14 @@
   <section class="page-banner">
     <div class="container">
       <h1>Contact Us</h1>
-      <p>Have a question about a vehicle, finance, or showroom hours? Send us your query below.</p>
+      <p>Have a question about a vehicle, finance, or trade-in? Send us a message or visit our showroom.</p>
     </div>
   </section>
 
   <main class="container main-section">
     <div class="contact-layout">
       <form class="form-card" action="contact-thank-you.html" method="get">
-        <h2>Submit a Query</h2>
+        <h2>Send Us a Message</h2>
 
         <div class="field">
           <label for="contact-name">Full Name</label>
@@ -49,35 +49,38 @@
         </div>
 
         <div class="field">
-          <label for="contact-topic">Subject</label>
-          <select id="contact-topic" name="topic">
-            <option value="General Query">General Query</option>
-            <option value="Vehicle Availability">Vehicle Availability</option>
-            <option value="Test Drive Booking">Test Drive Booking</option>
-            <option value="Finance & Trade-In">Finance &amp; Trade-In</option>
+          <label for="contact-topic">Inquiry Topic</label>
+          <select id="contact-topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="vehicle">Vehicle Availability / Test Drive</option>
+            <option value="finance">Vehicle Finance</option>
+            <option value="sell">Sell or Trade In a Car</option>
+            <option value="general">General Question</option>
           </select>
         </div>
 
         <div class="field">
-          <label for="contact-query">Your Query</label>
-          <textarea id="contact-query" name="query" rows="5" placeholder="Write your message or question here..." required></textarea>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
         </div>
 
-        <button type="submit" class="btn btn-primary">Submit Query</button>
+        <button type="submit" class="btn btn-primary">Send Message</button>
       </form>
 
-      <div class="info-cards" style="grid-template-columns: 1fr;">
+      <div class="info-cards">
         <div class="info-card">
           <h3>Showroom Location</h3>
-          <p>170 Penguin Street, Johannesburg</p>
+          <p>42 Main Drive, Auto Park<br />Makhanda, Eastern Cape</p>
         </div>
+
         <div class="info-card">
-          <h3>Sales &amp; Enquiries</h3>
-          <p>Phone: 076 555 0194<br />Email: sales@auto4sale.co.za</p>
+          <h3>Sales &amp; Support</h3>
+          <p>Phone: 046 555 0194<br />Email: sales@auto4sale.co.za</p>
         </div>
+
         <div class="info-card">
           <h3>Trading Hours</h3>
-          <p>Mon – Fri: 08:00 – 17:30<br />Saturday: 08:30 – 14:00<br />Sunday: Closed</p>
+          <p>Mon – Fri: 08:00 – 17:30<br />Saturday: 08:30 – 13:00<br />Sunday: Closed</p>
         </div>
       </div>
     </div>
