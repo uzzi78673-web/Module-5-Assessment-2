@@ -481,25 +481,25 @@ input[name="car-filter"] {
     gap: 14px;
     font-size: 0.88rem;
   }
-.modal-img {
+  
+.modal-card .modal-img {
   width: 100%;
-  height: 220px;
+  height: 180px;
   object-fit: cover;
   border-radius: 8px;
   display: block;
 }
 
-.modal-gallery {
+.modal-card .modal-gallery {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;
-  margin-top: 8px;
-  margin-bottom: 12px;
+  margin: 8px 0 12px;
 }
 
-.modal-gallery img {
+.modal-card .modal-gallery img {
   width: 100%;
-  height: 120px;
+  height: 110px;
   object-fit: cover;
   border-radius: 6px;
   display: block;
